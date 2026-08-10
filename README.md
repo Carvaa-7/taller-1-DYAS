@@ -28,7 +28,7 @@ La vista trabaja únicamente con las abstracciones:
 
 ---
 
-### 2️⃣ No existe código duplicado (DRY)
+### 2️ No existe código duplicado (DRY)
 
 Las implementaciones concretas:
 
@@ -43,7 +43,7 @@ Comparten contrato común y responsabilidades separadas, evitando duplicación d
 ---
 
 Estilos Implementados
-### 🟢 Estilo 1 – Sprite
+### Estilo 1 – Sprite
 
 - Renderizado mediante imágenes (BufferedImage)
 - Basado en sprites
@@ -51,7 +51,7 @@ Estilos Implementados
 
 // styleFactory = new SpriteStyleFactory();
 
-### 🔵 Estilo 2 – Vectorial
+###  Estilo 2 – Vectorial
 
 Implementado usando primitivas geométricas:
 
@@ -63,21 +63,21 @@ Para activarlo, descomentar en Game.java línea 66:
 
 styleFactory = new VectorialStyleFactory();
 
-### 🟣 Estilo 3 – Vectorial Colorido
+###  Estilo 3 – Vectorial Colorido
 
 - Basado en primitivas geométricas
 - Implementación con variación de colores
 
 // styleFactory = new ColorfulVectorialStyleFactory();
 
-### ⚙️ Funcionamiento General
+###  Funcionamiento General
 
 - Game instancia una StyleFactory.
 - View recibe la fábrica.
 - La vista crea los estilos usando abstracciones.
 - La lógica del juego funciona independientemente del estilo gráfico.
 
-### 🧩 Beneficios
+###  Beneficios
 
 - Arquitectura extensible
 - Bajo acoplamiento
