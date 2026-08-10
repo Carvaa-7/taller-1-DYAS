@@ -1,12 +1,6 @@
-# 🎮 Game Architecture – Implementación Abstract Factory
+#  Game Architecture – Implementación Abstract Factory
 
-Integrantes del equipo:
-
-- Brayan Presiga Sepulveda - 0000301424
-- Juan David Sanchez Roldan - 0000340321
-- Yuly Dayana Rodríguez Salcedo -0000305314
-
-## 📌 Descripción
+##  Descripción
 
 Este proyecto implementa un videojuego aplicando el patrón de diseño **Abstract Factory**, garantizando desacoplamiento entre la lógica del juego y su representación visual.
 
@@ -14,16 +8,16 @@ La arquitectura permite cambiar completamente el estilo gráfico sin modificar l
 
 ---
 
-## 🖼 Diagrama de Arquitectura
+##  Diagrama de Arquitectura
 
 ![Diagrama de juego](imagenGame.png)
 
 
 ---
 
-## 🎯 Requisitos del Ejercicio Cumplidos
+##  Requisitos del Ejercicio Cumplidos
 
-### 1️⃣ La vista no depende de implementaciones concretas
+### 1️ La vista no depende de implementaciones concretas
 
 En la clase `View`:
 
