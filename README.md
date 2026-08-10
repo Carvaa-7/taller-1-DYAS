@@ -5,14 +5,6 @@
 Este proyecto implementa un videojuego aplicando el patrón de diseño **Abstract Factory**, garantizando desacoplamiento entre la lógica del juego y su representación visual.
 
 La arquitectura permite cambiar completamente el estilo gráfico sin modificar la lógica principal del juego.
-
----
-
-##  Diagrama de Arquitectura
-
-![Diagrama de juego](imagenGame.png)
-
-
 ---
 
 ##  Requisitos del Ejercicio Cumplidos
